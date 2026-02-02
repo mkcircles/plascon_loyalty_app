@@ -193,7 +193,7 @@ const App: React.FC = () => {
 
   return (
     <HashRouter>
-      <div className="flex flex-col min-h-screen bg-background-light dark:bg-background-dark max-w-md mx-auto shadow-2xl relative overflow-x-hidden">
+      <div className="flex flex-col min-h-screen bg-background-light dark:bg-background-dark max-w-md mx-auto shadow-2xl relative overflow-x-hidden pt-[env(safe-area-inset-top)]">
         <Routes>
           <Route path="/onboarding" element={!user ? <Onboarding /> : <Navigate to="/" />} />
           <Route path="/login" element={!user ? (
