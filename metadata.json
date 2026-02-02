@@ -1,0 +1,7 @@
+{
+  "name": "Plascon Heroes Club",
+  "description": "The ultimate loyalty program for Plascon painters. Join a community of professionals and get rewarded for your work.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

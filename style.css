@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Manrope", sans-serif;
+    --color-primary: #13eca4;
+    --color-background-light: #f6f8f7;
+    --color-background-dark: #0a1410;
+    --color-surface-dark: #13261f;
+    --color-border-dark: #2a4d41;
+    --color-text-muted: #92c9b7;
+
+    --border-radius: {
+        "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"
+    }
+}
+
+@layer utilities {
+    .btn {
+        @apply px-4 py-2 rounded-full text-white bg-blue-500 hover:bg-blue-600 transition-colors;
+    }
+}
