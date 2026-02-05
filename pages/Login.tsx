@@ -63,41 +63,19 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
     <div className="relative w-full h-screen bg-[#0a1410] overflow-hidden flex flex-col font-display">
 
       {/* Top Graphic Section */}
-      <div className="relative w-full h-[45%] bg-gradient-to-br from-[#10b981] to-[#059669] overflow-hidden">
-
-        {/* Organic Contour Lines Pattern */}
-        <div className="absolute inset-0 opacity-20 pointer-events-none">
-          <svg className="w-full h-full" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
-            <path d="M-50 200 Q 100 100 250 250 T 550 200 T 850 300" stroke="white" strokeWidth="2" fill="none" />
-            <path d="M-50 250 Q 100 150 250 300 T 550 250 T 850 350" stroke="white" strokeWidth="2" fill="none" />
-            <path d="M-50 300 Q 100 200 250 350 T 550 300 T 850 400" stroke="white" strokeWidth="2" fill="none" />
-            <path d="M-50 350 Q 100 250 250 400 T 550 350 T 850 450" stroke="white" strokeWidth="2" fill="none" />
-
-            <circle cx="600" cy="150" r="100" stroke="white" strokeWidth="1.5" fill="none" opacity="0.5" />
-            <circle cx="600" cy="150" r="130" stroke="white" strokeWidth="1.5" fill="none" opacity="0.4" />
-            <circle cx="600" cy="150" r="160" stroke="white" strokeWidth="1.5" fill="none" opacity="0.3" />
-
-            <circle cx="100" cy="450" r="80" stroke="white" strokeWidth="1.5" fill="none" opacity="0.5" />
-            <circle cx="100" cy="450" r="110" stroke="white" strokeWidth="1.5" fill="none" opacity="0.4" />
-          </svg>
-        </div>
-
-        {/* Floating Abstract Orbs for Depth */}
-        <div className="absolute top-10 right-10 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
-        <div className="absolute bottom-20 left-10 w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
-
-        {/* Wave Divider */}
-        <div className="absolute bottom-[-1px] left-0 w-full leading-none">
-          <svg viewBox="0 0 1440 320" className="w-full h-auto block" preserveAspectRatio="none">
-            <path fill="#0a1410" fillOpacity="1" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,250.7C960,235,1056,181,1152,165.3C1248,149,1344,171,1392,181.3L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+      <div className="relative w-full h-[35%] bg-white">
+        <img src="assets/plascon.png" alt="Plascon" className="h-[120px] absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" />
+        <div className="absolute bottom-5 left-0 w-full leading-none">
+          <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-auto">
+            <path d="M0 120V60C240 100 480 100 720 60C960 20 1200 20 1440 60V120H0Z" fill="#0a1410" />
           </svg>
         </div>
       </div>
 
       {/* Bottom Content Section */}
-      <div className="flex-1 bg-[#0a1410] px-8 -mt-6 relative z-10 flex flex-col items-center">
+      <div className="flex-1 bg-[#0a1410] px-8 pt-10 -mt-6 relative z-10 flex flex-col items-center">
         <div className="w-full max-w-sm">
-          <h1 className="text-[36px] font-bold text-white mb-2 tracking-tight">Sign in</h1>
+          <h1 className="text-[30px] font-bold text-white mb-2 tracking-tight">Sign in</h1>
           <p className="text-slate-400 text-sm mb-8">Access your loyalty account</p>
 
           <form onSubmit={handleSubmit} className="flex flex-col gap-6 w-full">
@@ -147,7 +125,7 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
               </div>
             </div>
 
-            <div className="space-y-1.5">
+            <div className="space-y-1">
               <div className="flex justify-between items-center px-4">
                 <label className="text-xs font-bold text-slate-400 uppercase tracking-wider" htmlFor="pin">
                   5-digit PIN

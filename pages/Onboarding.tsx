@@ -6,33 +6,33 @@ const slides = [
         id: 1,
         title: "Welcome to Plascon Heroes Club",
         description: "The ultimate loyalty program for Plascon painters. Join a community of professionals and get rewarded for your work.",
-        icon: "verified_user",
+        // icon: "verified_user",
         color: "from-blue-500 to-cyan-400",
-        image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=2670&auto=format&fit=crop" // Construction/Painting workers
+        image: "https://images.unsplash.com/photo-1652829069834-2c05031199c5?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" // Construction/Painting workers
     },
     {
         id: 2,
-        title: "Scan & Earn",
-        description: "Found a code on a paint bucket? Simply scan or enter it to instantly earn loyalty points.",
-        icon: "qr_code_scanner",
+        title: "Buy & Earn",
+        description: "Buy any Plascon paint, find the code on the lid, and enter it to instantly earn loyalty points.",
+        // icon: "qr_code_scanner",
         color: "from-[#13eca4] to-emerald-600",
-        image: "https://images.unsplash.com/photo-1595079676339-1534801fafde?q=80&w=2670&auto=format&fit=crop" // Holding phone/Scanning
+        image: "https://images.unsplash.com/photo-1717281234297-3def5ae3eee1?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" // Holding phone/Scanning
     },
     {
         id: 3,
         title: "Track Your Wallet",
         description: "Monitor your earnings in real-time. See your balance grow with every job you complete.",
-        icon: "account_balance_wallet",
+        // icon: "account_balance_wallet",
         color: "from-purple-500 to-indigo-600",
-        image: "https://images.unsplash.com/photo-1579621970588-a35d0e7ab9b6?q=80&w=2670&auto=format&fit=crop" // Finance/Growth
+        image: "https://images.unsplash.com/photo-1742900280861-32bed068938b?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" // Finance/Growth
     },
     {
         id: 4,
         title: "Get Rewards",
-        description: "Withdraw your hard-earned cash directly to your mobile money or bank account. Fast and secure.",
-        icon: "payments",
+        description: "Withdraw your hard-earned cash directly to your mobile money. Fast and secure.",
+        // icon: "payments",
         color: "from-orange-500 to-red-500",
-        image: "https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?q=80&w=2670&auto=format&fit=crop" // Payment/Success
+        image: "https://images.unsplash.com/photo-1523536334348-b792b2c0fa41?q=80&w=955&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" // Payment/Success
     }
 ];
 
@@ -88,11 +88,13 @@ const Onboarding: React.FC = () => {
                     <div className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-gradient-to-br blur-3xl opacity-60 transition-colors duration-500 ${slides[currentSlide].color}`}></div>
 
                     {/* Icon */}
-                    <div className="relative size-24 rounded-[28px] bg-white/10 border border-white/10 backdrop-blur-xl flex items-center justify-center shadow-2xl">
-                        <span className="material-symbols-outlined text-[48px] text-white drop-shadow-md">
-                            {slides[currentSlide].icon}
-                        </span>
-                    </div>
+                    {slides[currentSlide].icon && (
+                        <div className="relative size-24 rounded-[28px] bg-white/10 border border-white/10 backdrop-blur-xl flex items-center justify-center shadow-2xl">
+                            <span className="material-symbols-outlined text-[48px] text-white drop-shadow-md">
+                                {slides[currentSlide].icon}
+                            </span>
+                        </div>
+                    )}
                 </div>
 
                 {/* Text Content */}

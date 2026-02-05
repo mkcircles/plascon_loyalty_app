@@ -151,7 +151,7 @@ export const api = {
         headers: getAuthHeaders()
       });
       const result = await handleResponse(response, true);
-      console.log("apiService: handleResponse success. Raw result:", result);
+      //console.log("apiService: handleResponse success. Raw result:", result);
 
       let data: LoyaltyCode[] = [];
       let meta: any = {};
@@ -172,12 +172,12 @@ export const api = {
         meta = result;
       } else {
         // Fallback: search for ANY array in the object
-        console.warn("apiService: Standard paths failed. Searching for any array in:", result);
+        //console.warn("apiService: Standard paths failed. Searching for any array in:", result);
         const keys = Object.keys(result);
         let found = false;
         for (const key of keys) {
           if (Array.isArray(result[key])) {
-            console.log(`apiService: Found fallback array at result.${key}`);
+            //console.log(`apiService: Found fallback array at result.${key}`);
             data = result[key];
             meta = result;
             found = true;
@@ -186,7 +186,7 @@ export const api = {
         }
 
         if (!found) {
-          console.error("apiService: No array found in response!");
+          //console.error("apiService: No array found in response!");
           data = [];
           meta = result;
         }
@@ -203,7 +203,7 @@ export const api = {
 
       return { data, meta };
     } catch (e) {
-      console.log('apiService: Fetch history FAILED:', e);
+      //console.log('apiService: Fetch history FAILED:', e);
       return { data: [], meta: {} };
     }
   },
@@ -276,7 +276,7 @@ export const api = {
 
       return { withdrawals: refinedWithdrawals, lifetime };
     } catch (e) {
-      console.error('Fetch withdrawals failed:', e);
+      //console.error('Fetch withdrawals failed:', e);
       return { withdrawals: [], lifetime: 0 };
     }
   },
